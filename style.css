@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+body {
+    background-color: rosybrown;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: normal;
+}
+section{
+    margin-top: 2rem;
+}
+.containerTasks{
+    gap: 2rem;
+    width: clamp(400px, 50vw, 800px);
+    border-radius: 12px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    background-color: white;
+    margin-top: 1rem;
+}
+.tasksClass {
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    height: 7vh;
+    background-color: grey;
+    margin: 1rem;
+    border-radius: 12px;
+}
+
+input {
+    width: 40vw;
+    padding-left: 1rem;
+    outline: none;
+    background-color: grey;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.separar {
+    display: flex;
+    gap: 2rem;
+    padding-right: 1rem;
+}
+
+.ri-pencil-line {
+    cursor: pointer;
+}
+
+.ri-delete-bin-line {
+    cursor: pointer;
+}

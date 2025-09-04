@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="bg-blue-400 flex justify-center p-10 text-3xl">
+        <h1>TODO LIST JAVASCRIPT</h1>
+    </header>
+    <section class="flex justify-center center m-1.5">
+        <input id="input" class="border-2 rounded-2xl p-1" type="text" placeholder="Write your task: " autocomplete="off">
+        <button id="addButton" class="border-2 rounded-2xl p-2 cursor-pointer outline-0">+</button> 
+    </section>
+    <main>
+        <div id="tasksContainer"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
